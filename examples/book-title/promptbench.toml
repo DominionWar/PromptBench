@@ -1,0 +1,12 @@
+# Start the model first: python examples/local_model.py RUN --adapter ADAPTER
+
+[models.books-5m]
+provider = "openai"
+model = "books-5m"
+base_url = "http://127.0.0.1:8791/v1"
+max_tokens = 24
+
+[suites.titles]
+prompt = "book-title"
+dataset = "datasets/passages.jsonl"
+model = "books-5m"

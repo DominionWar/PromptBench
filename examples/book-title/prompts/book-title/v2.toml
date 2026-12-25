@@ -1,0 +1,4 @@
+user = """
+Which novel is this passage from?
+
+{{ passage }}"""

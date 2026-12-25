@@ -1,0 +1,4911 @@
+{
+ "format": 1,
+ "id": "20261225-160546-3421fb",
+ "created": "2026-12-25T16:05:46+00:00",
+ "promptbench": "0.1.0",
+ "suite": "titles",
+ "prompt": {
+  "name": "book-title",
+  "version": "v2",
+  "system": "",
+  "user": "Which novel is this passage from?\n\n{{ passage }}",
+  "sha256": "d588d2b7cb1da06158d792c14ac8a5561105d567bd6dcf120038cc0c75cd3043"
+ },
+ "model": {
+  "name": "books-5m",
+  "provider": "openai",
+  "model": "books-5m",
+  "max_tokens": 24,
+  "timeout": 120.0
+ },
+ "dataset": {
+  "path": "datasets/passages.jsonl",
+  "sha256": "32a06923d630ffae30ac41c0ff7c3a090567fb498038e86273ca2a01b23a9b99"
+ },
+ "repeat": 1,
+ "workers": 1,
+ "cases": [
+  {
+   "id": "p001",
+   "vars": {
+    "passage": "“I’m sure I’m not Ada,” she said, “for her hair goes in such long ringlets, and mine doesn’t go in ringlets at all; and I’m sure I can’t be Mabel, for I know all sorts of things, and she, oh! she knows such a very little! Besides, she’s she, and I’m I, and—oh dear, how puzzling it all is! I’ll try if I know all the things I used to know. Let me see"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Alice's Adventures in Wonderland"
+    }
+   ]
+  },
+  {
+   "id": "p002",
+   "vars": {
+    "passage": "As she said this she looked down at her hands, and was surprised to see that she had put on one of the Rabbit’s little white kid gloves while she was talking. “How can I have done that?” she thought. “I must be growing small again.” She got up and went to the table to measure herself by it, and found that, as nearly as she could guess, she was now "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Alice's Adventures in Wonderland"
+    }
+   ]
+  },
+  {
+   "id": "p003",
+   "vars": {
+    "passage": "“A knot!” said Alice, always ready to make herself useful, and looking anxiously about her. “Oh, do let me help to undo it!” “I shall do nothing of the sort,” said the Mouse, getting up and walking away. “You insult me by talking such nonsense!” “I didn’t mean it!” pleaded poor Alice. “But you’re so easily offended, you know!” The Mouse only growle"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Alice's Adventures in Wonderland"
+    }
+   ]
+  },
+  {
+   "id": "p004",
+   "vars": {
+    "passage": "This time Alice waited patiently until it chose to speak again. In a minute or two the Caterpillar took the hookah out of its mouth and yawned once or twice, and shook itself. Then it got down off the mushroom, and crawled away in the grass, merely remarking as it went, “One side will make you grow taller, and the other side will make you grow shor"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Alice's Adventures in Wonderland"
+    }
+   ]
+  },
+  {
+   "id": "p005",
+   "vars": {
+    "passage": "The first witness was the Hatter. He came in with a teacup in one hand and a piece of bread-and-butter in the other. “I beg pardon, your Majesty,” he began, “for bringing these in: but I hadn’t quite finished my tea when I was sent for.” “You ought to have finished,” said the King. “When did you begin?” The Hatter looked at the March Hare, who had "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Alice's Adventures in Wonderland"
+    }
+   ]
+  },
+  {
+   "id": "p006",
+   "vars": {
+    "passage": "The Time Machine An Invention by H. G. Wells CONTENTS I Introduction II The Machine III The Time Traveller Returns IV Time Travelling V In the Golden Age VI The Sunset of Mankind VII A Sudden Shock VIII Explanation IX The Morlocks X When Night Came XI The Palace of Green Porcelain XII In the Darkness XIII The Trap of the White Sphinx XIV The Furthe"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p007",
+   "vars": {
+    "passage": "“Scientific people,” proceeded the Time Traveller, after the pause required for the proper assimilation of this, “know very well that Time is only a kind of Space. Here is a popular scientific diagram, a weather record. This line I trace with my finger shows the movement of the barometer. Yesterday it was so high, yesterday night it fell, then this"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p008",
+   "vars": {
+    "passage": "“In which case they would certainly plough you for the Little-go. The German scholars have improved Greek so much.” “Then there is the future,” said the Very Young Man. “Just think! One might invest all one’s money, leave it to accumulate at interest, and hurry on ahead!” “To discover a society,” said I, “erected on a strictly communistic basis.” “"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p009",
+   "vars": {
+    "passage": "“And here I must admit that I learnt very little of drains and bells and modes of conveyance, and the like conveniences, during my time in this real future. In some of these visions of Utopias and coming times which I have read, there is a vast amount of detail about building, and social arrangements, and so forth. But while such details are easy e"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p010",
+   "vars": {
+    "passage": "“The great triumph of Humanity I had dreamed of took a different shape in my mind. It had been no such triumph of moral education and general co-operation as I had imagined. Instead, I saw a real aristocracy, armed with a perfected science and working to a logical conclusion the industrial system of today. Its triumph had not been simply a triumph "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p011",
+   "vars": {
+    "passage": "“I was in an agony of discomfort. I had some thought of trying to go up the shaft again, and leave the Underworld alone. But even while I turned this over in my mind I continued to descend. At last, with intense relief, I saw dimly coming up, a foot to the right of me, a slender loophole in the wall. Swinging myself in, I found it was the aperture "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p012",
+   "vars": {
+    "passage": "“But, as I walked over the smoking ashes under the bright morning sky, I made a discovery. In my trouser pocket were still some loose matches. The box must have leaked before it was lost. XIII. The Trap of the White Sphinx “About eight or nine in the morning I came to the same seat of yellow metal from which I had viewed the world upon the evening "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p013",
+   "vars": {
+    "passage": "“It is a law of nature we overlook, that intellectual versatility is the compensation for change, danger, and trouble. An animal perfectly in harmony with its environment is a perfect mechanism. Nature never appeals to intelligence until habit and instinct are useless. There is no intelligence where there is no change and no need of change. Only th"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p014",
+   "vars": {
+    "passage": "“As I drove on, a peculiar change crept over the appearance of things. The palpitating greyness grew darker; then—though I was still travelling with prodigious velocity—the blinking succession of day and night, which was usually indicative of a slower pace, returned, and grew more and more marked. This puzzled me very much at first. The alternation"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p015",
+   "vars": {
+    "passage": "“I stopped very gently and sat upon the Time Machine, looking round. The sky was no longer blue. North-eastward it was inky black, and out of the blackness shone brightly and steadily the pale white stars. Overhead it was a deep Indian red and starless, and south-eastward it grew brighter to a glowing scarlet where, cut by the horizon, lay the huge"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Time Machine"
+    }
+   ]
+  },
+  {
+   "id": "p016",
+   "vars": {
+    "passage": "It was this, as much as anything, that gave people courage, and I suppose the new arrivals from Woking also helped to restore confidence. At any rate, as the dusk came on a slow, intermittent movement upon the sand-pits began, a movement that seemed to gather force as the stillness of the evening about the cylinder remained unbroken. Vertical black"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p017",
+   "vars": {
+    "passage": "The news of the massacre probably reached Chobham, Woking, and Ottershaw about the same time. In Woking the shops had closed when the tragedy happened, and a number of people, shop people and so forth, attracted by the stories they had heard, were walking over the Horsell Bridge and along the road between the hedges that runs out at last upon the c"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p018",
+   "vars": {
+    "passage": "They seemed amazingly busy. I began to ask myself what they could be. Were they intelligent mechanisms? Such a thing I felt was impossible. Or did a Martian sit within each, ruling, directing, using, much as a man’s brain sits and rules in his body? I began to compare the things to human machines, to ask myself for the first time in my life how an "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p019",
+   "vars": {
+    "passage": "Several farm waggons and carts were moving creakily along the road to Addlestone, and suddenly through the gate of a field we saw, across a stretch of flat meadow, six twelve-pounders standing neatly at equal distances pointing towards Woking. The gunners stood by the guns waiting, and the ammunition waggons were at a business-like distance. The me"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p020",
+   "vars": {
+    "passage": "“There’s hosts of people driving into Kingston in traps and carts and things, with boxes of valuables and all that,” he said. “They come from Molesey and Weybridge and Walton, and they say there’s been guns heard at Chertsey, heavy firing, and that mounted soldiers have told them to get off at once because the Martians are coming. We heard guns fir"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p021",
+   "vars": {
+    "passage": "Beyond Victoria the public-houses were doing a lively trade with these arrivals. At all the street corners groups of people were reading papers, talking excitedly, or staring at these unusual Sunday visitors. They seemed to increase as night drew on, until at last the roads, my brother said, were like Epsom High Street on a Derby Day. My brother ad"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p022",
+   "vars": {
+    "passage": "After this it would seem that the three took counsel together and halted, and the scouts who were watching them report that they remained absolutely stationary for the next half hour. The Martian who had been overthrown crawled tediously out of his hood, a small brown figure, oddly suggestive from that distance of a speck of blight, and apparently "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p023",
+   "vars": {
+    "passage": "“Out of the way, there!” bawled a coachman, towering high; and my brother saw a closed carriage turning into the lane. The people crushed back on one another to avoid the horse. My brother pushed the pony and chaise back into the hedge, and the man drove by and stopped at the turn of the way. It was a carriage, with a pole for a pair of horses, but"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p024",
+   "vars": {
+    "passage": "For a time we did not see how this change affected our position, save that we were relieved of our fear of the Black Smoke. But later I perceived that we were no longer hemmed in, that now we might get away. So soon as I realised that the way of escape was open, my dream of action returned. But the curate was lethargic, unreasonable. “We are safe h"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p025",
+   "vars": {
+    "passage": "Apparently the vegetable kingdom in Mars, instead of having green for a dominant colour, is of a vivid blood-red tint. At any rate, the seeds which the Martians (intentionally or accidentally) brought with them gave rise in all cases to red-coloured growths. Only that known popularly as the red weed, however, gained any footing in competition with "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p026",
+   "vars": {
+    "passage": "The fact is that we had absolutely incompatible dispositions and habits of thought and action, and our danger and isolation only accentuated the incompatibility. At Halliford I had already come to hate the curate’s trick of helpless exclamation, his stupid rigidity of mind. His endless muttering monologue vitiated every effort I made to think out a"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p027",
+   "vars": {
+    "passage": "But so soon as this strangeness had been realised it passed, and my dominant motive became the hunger of my long and dismal fast. In the direction away from the pit I saw, beyond a red-covered wall, a patch of garden ground unburied. This gave me a hint, and I went knee-deep, and sometimes neck-deep, in the red weed. The density of the weed gave me"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p028",
+   "vars": {
+    "passage": "He paused. “Very likely these Martians will make pets of some of them; train them to do tricks—who knows?—get sentimental over the pet boy who grew up and had to be killed. And some, maybe, they will train to hunt us.” “No,” I cried, “that’s impossible! No human being——” “What’s the good of going on with such lies?” said the artilleryman. “There’s "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p029",
+   "vars": {
+    "passage": "At the corner of the lane that runs to Putney Bridge station I found a man lying. He was as black as a sweep with the black dust, alive, but helplessly and speechlessly drunk. I could get nothing from him but curses and furious lunges at my head. I think I should have stayed by him but for the brutal expression of his face. There was black dust alo"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p030",
+   "vars": {
+    "passage": "All down the line from there the aspect of the country was gaunt and unfamiliar; Wimbledon particularly had suffered. Walton, by virtue of its unburned pine woods, seemed the least hurt of any place along the line. The Wandle, the Mole, every little stream, was a heaped mass of red weed, in appearance between butcher’s meat and pickled cabbage. The"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The War of the Worlds"
+    }
+   ]
+  },
+  {
+   "id": "p031",
+   "vars": {
+    "passage": "But to return to dearer considerations. Shall I meet you again, after having traversed immense seas, and returned by the most southern cape of Africa or America? I dare not expect such success, yet I cannot bear to look on the reverse of the picture. Continue for the present to write to me by every opportunity: I may receive your letters on some oc"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Frankenstein"
+    }
+   ]
+  },
+  {
+   "id": "p032",
+   "vars": {
+    "passage": "Yesterday the stranger said to me, “You may easily perceive, Captain Walton, that I have suffered great and unparalleled misfortunes. I had determined at one time that the memory of these evils should die with me, but you have won me to alter my determination. You seek for knowledge and wisdom, as I once did; and I ardently hope that the gratificat"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Frankenstein"
+    }
+   ]
+  },
+  {
+   "id": "p033",
+   "vars": {
+    "passage": "When I found so astonishing a power placed within my hands, I hesitated a long time concerning the manner in which I should employ it. Although I possessed the capacity of bestowing animation, yet to prepare a frame for the reception of it, with all its intricacies of fibres, muscles, and veins, still remained a work of inconceivable difficulty and"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Frankenstein"
+    }
+   ]
+  },
+  {
+   "id": "p034",
+   "vars": {
+    "passage": "We passed a fortnight in these perambulations: my health and spirits had long been restored, and they gained additional strength from the salubrious air I breathed, the natural incidents of our progress, and the conversation of my friend. Study had before secluded me from the intercourse of my fellow-creatures, and rendered me unsocial; but Clerval"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Frankenstein"
+    }
+   ]
+  },
+  {
+   "id": "p035",
+   "vars": {
+    "passage": "On my return, I found the following letter from my father:— “My dear Victor, “You have probably waited impatiently for a letter to fix the date of your return to us; and I was at first tempted to write only a few lines, merely mentioning the day on which I should expect you. But that would be a cruel kindness, and I dare not do it. What would be yo"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Frankenstein"
+    }
+   ]
+  },
+  {
+   "id": "p036",
+   "vars": {
+    "passage": "“The words induced me to turn towards myself. I learned that the possessions most esteemed by your fellow creatures were high and unsullied descent united with riches. A man might be respected with only one of these advantages, but without either he was considered, except in very rare instances, as a vagabond and a slave, doomed to waste his powers"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Frankenstein"
+    }
+   ]
+  },
+  {
+   "id": "p037",
+   "vars": {
+    "passage": "“But Paradise Lost excited different and far deeper emotions. I read it, as I had read the other volumes which had fallen into my hands, as a true history. It moved every feeling of wonder and awe that the picture of an omnipotent God warring with his creatures was capable of exciting. I often referred the several situations, as their similarity st"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Frankenstein"
+    }
+   ]
+  },
+  {
+   "id": "p038",
+   "vars": {
+    "passage": "“You are in the wrong,” replied the fiend; “and instead of threatening, I am content to reason with you. I am malicious because I am miserable. Am I not shunned and hated by all mankind? You, my creator, would tear me to pieces and triumph; remember that, and tell me why I should pity man more than he pities me? You would not call it murder if you "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Frankenstein"
+    }
+   ]
+  },
+  {
+   "id": "p039",
+   "vars": {
+    "passage": "I was soon introduced into the presence of the magistrate, an old benevolent man with calm and mild manners. He looked upon me, however, with some degree of severity, and then, turning towards my conductors, he asked who appeared as witnesses on this occasion. About half a dozen men came forward; and, one being selected by the magistrate, he depose"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Frankenstein"
+    }
+   ]
+  },
+  {
+   "id": "p040",
+   "vars": {
+    "passage": "“Well! And hallo you!” said Jerry, more hoarsely than before. “Come on at a footpace! d’ye mind me? And if you’ve got holsters to that saddle o’ yourn, don’t let me see your hand go nigh ’em. For I’m a devil at a quick mistake, and when I make one it takes the form of Lead. So now let’s look at you.” The figures of a horse and rider came slowly thr"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p041",
+   "vars": {
+    "passage": "They paid for their wine, and left the place. The eyes of Monsieur Defarge were studying his wife at her knitting when the elderly gentleman advanced from his corner, and begged the favour of a word. “Willingly, sir,” said Monsieur Defarge, and quietly stepped with him to the door. Their conference was very short, but very decided. Almost at the fi"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p042",
+   "vars": {
+    "passage": "A woman of orderly and industrious appearance rose from her knees in a corner, with sufficient haste and trepidation to show that she was the person referred to. “What!” said Mr. Cruncher, looking out of bed for a boot. “You’re at it agin, are you?” After hailing the morn with this second salutation, he threw a boot at the woman as a third. It was "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p043",
+   "vars": {
+    "passage": "“Once. When he called at my lodgings in London. Some three years, or three years and a half ago.” “Can you identify him as your fellow-passenger on board the packet, or speak to his conversation with your daughter?” “Sir, I can do neither.” “Is there any particular and special reason for your being unable to do either?” He answered, in a low voice,"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p044",
+   "vars": {
+    "passage": "“In making some alterations, the workmen came upon an old dungeon, which had been, for many years, built up and forgotten. Every stone of its inner wall was covered by inscriptions which had been carved by prisoners--dates, names, complaints, and prayers. Upon a corner stone in an angle of the wall, one prisoner, who seemed to have gone to executio"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p045",
+   "vars": {
+    "passage": "So cowed was their condition, and so long and hard their experience of what such a man could do to them, within the law and beyond it, that not a voice, or a hand, or even an eye was raised. Among the men, not one. But the woman who stood knitting looked up steadily, and looked the Marquis in the face. It was not for his dignity to notice it; his c"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p046",
+   "vars": {
+    "passage": "“Why?” said Stryver. “Now, I’ll put you in a corner,” forensically shaking a forefinger at him. “You are a man of business and bound to have a reason. State your reason. Why wouldn’t you go?” “Because,” said Mr. Lorry, “I wouldn’t go on such an object without having some cause to believe that I should succeed.” “D--n me!” cried Stryver, “but this b"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p047",
+   "vars": {
+    "passage": "Madame Defarge and monsieur her husband returned amicably to the bosom of Saint Antoine, while a speck in a blue cap toiled through the darkness, and through the dust, and down the weary miles of avenue by the wayside, slowly tending towards that point of the compass where the chateau of Monsieur the Marquis, now in his grave, listened to the whisp"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p048",
+   "vars": {
+    "passage": "“John Barsad,” repeated madame, after murmuring it once to herself. “Good. His appearance; is it known?” “Age, about forty years; height, about five feet nine; black hair; complexion dark; generally, rather handsome visage; eyes dark, face thin, long, and sallow; nose aquiline, but not straight, having a peculiar inclination towards the left cheek;"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p049",
+   "vars": {
+    "passage": "The unseen force was drawing him fast to itself, now, and all the tides and winds were setting straight and strong towards it. He left his two letters with a trusty porter, to be delivered half an hour before midnight, and no sooner; took horse for Dover; and began his journey. “For the love of Heaven, of justice, of generosity, of the honour of yo"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p050",
+   "vars": {
+    "passage": "“Citizen Defarge,” said he to Darnay’s conductor, as he took a slip of paper to write on. “Is this the emigrant Evrémonde?” “This is the man.” “Your age, Evrémonde?” “Thirty-seven.” “Married, Evrémonde?” “Yes.” “Where married?” “In England.” “Without doubt. Where is your wife, Evrémonde?” “In England.” “Without doubt. You are consigned, Evrémonde, "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p051",
+   "vars": {
+    "passage": "So strangely clouded were these refinements by the prison manners and gloom, so spectral did they become in the inappropriate squalor and misery through which they were seen, that Charles Darnay seemed to stand in a company of the dead. Ghosts all! The ghost of beauty, the ghost of stateliness, the ghost of elegance, the ghost of pride, the ghost o"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p052",
+   "vars": {
+    "passage": "But, he had never seen his friend in his present aspect: he had never at all known him in his present character. For the first time the Doctor felt, now, that his suffering was strength and power. For the first time he felt that in that sharp fire, he had slowly forged the iron which could break the prison door of his daughter’s husband, and delive"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p053",
+   "vars": {
+    "passage": "“Though it’s not important,” repeated Carton, in the same mechanical way--“though it’s not important--No, it’s not important. No. Yet I know the face.” “I think not. I am sure not. It can’t be,” said the spy. “It-can’t-be,” muttered Sydney Carton, retrospectively, and idling his glass (which fortunately was a small one) again. “Can’t-be. Spoke good"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p054",
+   "vars": {
+    "passage": "And all the worse for the doomed man, that the denouncer was a well-known citizen, his own attached friend, the father of his wife. One of the frenzied aspirations of the populace was, for imitations of the questionable public virtues of antiquity, and for sacrifices and self-immolations on the people’s altar. Therefore when the President said (els"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p055",
+   "vars": {
+    "passage": "In the black prison of the Conciergerie, the doomed of the day awaited their fate. They were in number as the weeks of the year. Fifty-two were to roll that afternoon on the life-tide of the city to the boundless everlasting sea. Before their cells were quit of them, new occupants were appointed; before their blood ran into the blood spilled yester"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "A Tale of Two Cities"
+    }
+   ]
+  },
+  {
+   "id": "p056",
+   "vars": {
+    "passage": "Then all of a sudden there was a tremendous explosion of oaths and other noises--the chair and table went over in a lump, a clash of steel followed, and then a cry of pain, and the next instant I saw Black Dog in full flight, and the captain hotly pursuing, both with drawn cutlasses, and the former streaming blood from the left shoulder. Just at th"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Treasure Island"
+    }
+   ]
+  },
+  {
+   "id": "p057",
+   "vars": {
+    "passage": "I tried and found by experiment that the tide kept sweeping us westward until I had laid her head due east, or just about right angles to the way we ought to go. “We’ll never get ashore at this rate,” said I. “If it’s the only course that we can lie, sir, we must even lie it,” returned the captain. “We must keep upstream. You see, sir,” he went on,"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Treasure Island"
+    }
+   ]
+  },
+  {
+   "id": "p058",
+   "vars": {
+    "passage": "At any risk, we put the boat’s head direct for the landing-place. By this time we had got so far out of the run of the current that we kept steerage way even at our necessarily gentle rate of rowing, and I could keep her steady for the goal. But the worst of it was that with the course I now held we turned our broadside instead of our stern to the "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Treasure Island"
+    }
+   ]
+  },
+  {
+   "id": "p059",
+   "vars": {
+    "passage": "When I had first sallied from the door, the other mutineers had been already swarming up the palisade to make an end of us. One man, in a red night-cap, with his cutlass in his mouth, had even got upon the top and thrown a leg across. Well, so short had been the interval that when I found my feet again all was in the same posture, the fellow with t"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Treasure Island"
+    }
+   ]
+  },
+  {
+   "id": "p060",
+   "vars": {
+    "passage": "We made a curious figure, had anyone been there to see us--all in soiled sailor clothes and all but me armed to the teeth. Silver had two guns slung about him--one before and one behind--besides the great cutlass at his waist and a pistol in each pocket of his square-tailed coat. To complete his strange appearance, Captain Flint sat perched upon hi"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Treasure Island"
+    }
+   ]
+  },
+  {
+   "id": "p061",
+   "vars": {
+    "passage": "“Harry,” said Basil Hallward, looking him straight in the face, “every portrait that is painted with feeling is a portrait of the artist, not of the sitter. The sitter is merely the accident, the occasion. It is not he who is revealed by the painter; it is rather the painter who, on the coloured canvas, reveals himself. The reason I will not exhibi"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p062",
+   "vars": {
+    "passage": "“He is all my art to me now,” said the painter gravely. “I sometimes think, Harry, that there are only two eras of any importance in the world’s history. The first is the appearance of a new medium for art, and the second is the appearance of a new personality for art also. What the invention of oil-painting was to the Venetians, the face of Antino"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p063",
+   "vars": {
+    "passage": "They took their seats amidst a crowd of watchers. The tulip-beds across the road flamed like throbbing rings of fire. A white dust—tremulous cloud of orris-root it seemed—hung in the panting air. The brightly coloured parasols danced and dipped like monstrous butterflies. She made her brother talk of himself, his hopes, his prospects. He spoke slow"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p064",
+   "vars": {
+    "passage": "Yet it was watching him, with its beautiful marred face and its cruel smile. Its bright hair gleamed in the early sunlight. Its blue eyes met his own. A sense of infinite pity, not for himself, but for the painted image of himself, came over him. It had altered already, and would alter more. Its gold would wither into grey. Its red and white roses "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p065",
+   "vars": {
+    "passage": "“I see you did. Don’t speak. Wait till you hear what I have to say. Dorian, from the moment I met you, your personality had the most extraordinary influence over me. I was dominated, soul, brain, and power, by you. You became to me the visible incarnation of that unseen ideal whose memory haunts us artists like an exquisite dream. I worshipped you."
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p066",
+   "vars": {
+    "passage": "As the door closed, Dorian put the key in his pocket and looked round the room. His eye fell on a large, purple satin coverlet heavily embroidered with gold, a splendid piece of late seventeenth-century Venetian work that his grandfather had found in a convent near Bologna. Yes, that would serve to wrap the dreadful thing in. It had perhaps served "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p067",
+   "vars": {
+    "passage": "Dorian Gray glanced at the picture, and suddenly an uncontrollable feeling of hatred for Basil Hallward came over him, as though it had been suggested to him by the image on the canvas, whispered into his ear by those grinning lips. The mad passions of a hunted animal stirred within him, and he loathed the man who was seated at the table, more than"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p068",
+   "vars": {
+    "passage": "Gradually the events of the preceding night crept with silent, blood-stained feet into his brain and reconstructed themselves there with terrible distinctness. He winced at the memory of all that he had suffered, and for a moment the same curious feeling of loathing for Basil Hallward that had made him kill him as he sat in the chair came back to h"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p069",
+   "vars": {
+    "passage": "“You will never marry again, Lady Narborough,” broke in Lord Henry. “You were far too happy. When a woman marries again, it is because she detested her first husband. When a man marries again, it is because he adored his first wife. Women try their luck; men risk theirs.” “Narborough wasn’t perfect,” cried the old lady. “If he had been, you would n"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p070",
+   "vars": {
+    "passage": "After a little time he heard steps in the passage and the chain being unhooked. The door opened quietly, and he went in without saying a word to the squat misshapen figure that flattened itself into the shadow as he passed. At the end of the hall hung a tattered green curtain that swayed and shook in the gusty wind which had followed him in from th"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Picture of Dorian Gray"
+    }
+   ]
+  },
+  {
+   "id": "p071",
+   "vars": {
+    "passage": "When I could see again the driver was climbing into the calèche, and the wolves had disappeared. This was all so strange and uncanny that a dreadful fear came upon me, and I was afraid to speak or move. The time seemed interminable as we swept on our way, now in almost complete darkness, for the rolling clouds obscured the moon. We kept on ascendin"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p072",
+   "vars": {
+    "passage": "“We’ve told yarns by the camp-fire in the prairies; and dressed one another’s wounds after trying a landing at the Marquesas; and drunk healths on the shore of Titicaca. There are more yarns to be told, and other wounds to be healed, and another health to be drunk. Won’t you let this be at my camp-fire to-morrow night? I have no hesitation in askin"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p073",
+   "vars": {
+    "passage": "Before long the searchlight discovered some distance away a schooner with all sails set, apparently the same vessel which had been noticed earlier in the evening. The wind had by this time backed to the east, and there was a shudder amongst the watchers on the cliff as they realized the terrible danger in which she now was. Between her and the port"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p074",
+   "vars": {
+    "passage": "17 August.--No diary for two whole days. I have not had the heart to write. Some sort of shadowy pall seems to be coming over our happiness. No news from Jonathan, and Lucy seems to be growing weaker, whilst her mother’s hours are numbering to a close. I do not understand Lucy’s fading away as she is doing. She eats well and sleeps well, and enjoys"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p075",
+   "vars": {
+    "passage": "“P. S.--My patient being asleep, I open this to let you know something more. He has told me all about you, and that you are shortly to be his wife. All blessings to you both! He has had some fearful shock--so says our doctor--and in his delirium his ravings have been dreadful; of wolves and poison and blood; of ghosts and demons; and I fear to say "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p076",
+   "vars": {
+    "passage": "He is a selfish old beggar anyhow. He thinks of the loaves and fishes even when he believes he is in a Real Presence. His manias make a startling combination. When we closed in on him he fought like a tiger. He is immensely strong, for he was more like a wild beast than a man. I never saw a lunatic in such a paroxysm of rage before; and I hope I sh"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p077",
+   "vars": {
+    "passage": "“Arthur! Oh, my love, I am so glad you have come! Kiss me!” Arthur bent eagerly over to kiss her; but at that instant Van Helsing, who, like me, had been startled by her voice, swooped upon him, and catching him by the neck with both hands, dragged him back with a fury of strength which I never thought he could have possessed, and actually hurled h"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p078",
+   "vars": {
+    "passage": "30 September.--Mr. Harker arrived at nine o’clock. He had got his wife’s wire just before starting. He is uncommonly clever, if one can judge from his face, and full of energy. If this journal be true--and judging by one’s own wonderful experiences, it must be--he is also a man of great nerve. That going down to the vault a second time was a remark"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p079",
+   "vars": {
+    "passage": "“I want you to read the Burial Service.” She was interrupted by a deep groan from her husband; taking his hand in hers, she held it over her heart, and continued: “You must read it over me some day. Whatever may be the issue of all this fearful state of things, it will be a sweet thought to all or some of us. You, my dearest, will I hope read it, f"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p080",
+   "vars": {
+    "passage": "“And I,” said Mrs. Harker brightly, and more like her old self than she had been for many a long day, “shall try to be of use in all ways, and shall think and write for you as I used to do. Something is shifting from me in some strange way, and I feel freer than I have been of late!” The three younger men looked happier at the moment as they seemed"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Dracula"
+    }
+   ]
+  },
+  {
+   "id": "p081",
+   "vars": {
+    "passage": "We exchanged little conversation, and he halted at the entrance of Thrushcross Park, saying, I could make no error there. Our adieux were limited to a hasty bow, and then I pushed forward, trusting to my own resources; for the porter’s lodge is untenanted as yet. The distance from the gate to the Grange is two miles; I believe I managed to make it "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p082",
+   "vars": {
+    "passage": "“I assure you I was,” she returned. “She has been dying for your sake several weeks, and raving about you this morning, and pouring forth a deluge of abuse, because I represented your failings in a plain light, for the purpose of mitigating her adoration. But don’t notice it further: I wished to punish her sauciness, that’s all. I like her too well"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p083",
+   "vars": {
+    "passage": "“God bless thee, darling!” I cried, forgetting instantaneously my foolish fears. “Hareton, it’s Nelly! Nelly, thy nurse.” He retreated out of arm’s length, and picked up a large flint. “I am come to see thy father, Hareton,” I added, guessing from the action that Nelly, if she lived in his memory at all, was not recognised as one with me. He raised"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p084",
+   "vars": {
+    "passage": "The conversation ceased. Mrs. Linton sat down by the fire, flushed and gloomy. The spirit which served her was growing intractable: she could neither lay nor control it. He stood on the hearth with folded arms, brooding on his evil thoughts; and in this position I left them to seek the master, who was wondering what kept Catherine below so long. “E"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p085",
+   "vars": {
+    "passage": "Another week over—and I am so many days nearer health, and spring! I have now heard all my neighbour’s history, at different sittings, as the housekeeper could spare time from more important occupations. I’ll continue it in her own words, only a little condensed. She is, on the whole, a very fair narrator, and I don’t think I could improve her styl"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p086",
+   "vars": {
+    "passage": "“An undeniable truth,” she replied. “Listen to that child! It maintains a constant wail—send it out of my hearing for an hour; I sha’n’t stay any longer.” I rang the bell, and committed it to a servant’s care; and then I inquired what had urged her to escape from Wuthering Heights in such an unlikely plight, and where she meant to go, as she refuse"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p087",
+   "vars": {
+    "passage": "“‘He’s there, is he?’ exclaimed my companion, rushing to the gap. ‘If I can get my arm out I can hit him!’ “I’m afraid, Ellen, you’ll set me down as really wicked; but you don’t know all, so don’t judge. I wouldn’t have aided or abetted an attempt on even his life for anything. Wish that he were dead, I must; and therefore I was fearfully disappoin"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p088",
+   "vars": {
+    "passage": "He was away three weeks. The first day or two my charge sat in a corner of the library, too sad for either reading or playing: in that quiet state she caused me little trouble; but it was succeeded by an interval of impatient, fretful weariness; and being too busy, and too old then, to run up and down amusing her, I hit on a method by which she mig"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p089",
+   "vars": {
+    "passage": "We had sad work with little Cathy that day: she rose in high glee, eager to join her cousin, and such passionate tears and lamentations followed the news of his departure that Edgar himself was obliged to soothe her, by affirming he should come back soon: he added, however, “if I can get him”; and there were no hopes of that. This promise poorly pa"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p090",
+   "vars": {
+    "passage": "“No, that man is not my son,” answered Heathcliff, pushing me aside. “But I have one, and you have seen him before too; and, though your nurse is in a hurry, I think both you and she would be the better for a little rest. Will you just turn this nab of heath, and walk into my house? You’ll get home earlier for the ease; and you shall receive a kind"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p091",
+   "vars": {
+    "passage": "“Then you believe I care more for my own feelings than yours, Cathy?” he said. “No, it was not because I disliked Mr. Heathcliff, but because Mr. Heathcliff dislikes me; and is a most diabolical man, delighting to wrong and ruin those he hates, if they give him the slightest opportunity. I knew that you could not keep up an acquaintance with your c"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p092",
+   "vars": {
+    "passage": "“I can get over the wall,” she said laughing. “The Grange is not a prison, Ellen, and you are not my gaoler. And besides, I’m almost seventeen: I’m a woman. And I’m certain Linton would recover quickly if he had me to look after him. I’m older than he is, you know, and wiser: less childish, am I not? And he’ll soon do as I direct him, with some sli"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p093",
+   "vars": {
+    "passage": "“I’ve been to Wuthering Heights, Ellen, and I’ve never missed going a day since you fell ill; except thrice before, and twice after you left your room. I gave Michael books and pictures to prepare Minny every evening, and to put her back in the stable: you mustn’t scold him either, mind. I was at the Heights by half-past six, and generally stayed t"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p094",
+   "vars": {
+    "passage": "“I gave him a cut with my whip, thinking perhaps he would murder me. He let go, thundering one of his horrid curses, and I galloped home more than half out of my senses. “I didn’t bid you good-night that evening, and I didn’t go to Wuthering Heights the next: I wished to go exceedingly; but I was strangely excited, and dreaded to hear that Linton w"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p095",
+   "vars": {
+    "passage": "“About three times, I think, we have been merry and hopeful, as we were the first evening; the rest of my visits were dreary and troubled: now with his selfishness and spite, and now with his sufferings: but I’ve learned to endure the former with nearly as little resentment as the latter. Mr. Heathcliff purposely avoids me: I have hardly seen him a"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p096",
+   "vars": {
+    "passage": "I thought it over aloud, in my master’s presence; walking straight from her room to his, and relating the whole story: with the exception of her conversations with her cousin, and any mention of Hareton. Mr. Linton was alarmed and distressed, more than he would acknowledge to me. In the morning, Catherine learnt my betrayal of her confidence, and s"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p097",
+   "vars": {
+    "passage": "“Yes,” she answered; “because he always made such a great deal of his sufferings, you know. He is not tolerably well, as he told me to tell papa; but he’s better, very likely.” “There you differ with me, Miss Cathy,” I remarked; “I should conjecture him to be far worse.” Linton here started from his slumber in bewildered terror, and asked if any on"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p098",
+   "vars": {
+    "passage": "Cathy ran to me instead of Linton, and knelt down and put her burning cheek on my lap, weeping aloud. Her cousin had shrunk into a corner of the settle, as quiet as a mouse, congratulating himself, I dare say, that the correction had alighted on another than him. Mr. Heathcliff, perceiving us all confounded, rose, and expeditiously made the tea him"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p099",
+   "vars": {
+    "passage": "We had just agreed the best destiny which could await Catherine would be a permission to continue resident at the Grange; at least during Linton’s life: he being allowed to join her there, and I to remain as housekeeper. That seemed rather too favourable an arrangement to be hoped for; and yet I did hope, and began to cheer up under the prospect of"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p100",
+   "vars": {
+    "passage": "“That was a great advance for the lad. She didn’t thank him; still, he felt gratified that she had accepted his assistance, and ventured to stand behind as she examined them, and even to stoop and point out what struck his fancy in certain old pictures which they contained; nor was he daunted by the saucy style in which she jerked the page from his"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p101",
+   "vars": {
+    "passage": "Both doors and lattices were open; and yet, as is usually the case in a coal-district, a fine red fire illumined the chimney: the comfort which the eye derives from it renders the extra heat endurable. But the house of Wuthering Heights is so large that the inmates have plenty of space for withdrawing out of its influence; and accordingly what inma"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p102",
+   "vars": {
+    "passage": "“Nelly, there is a strange change approaching; I’m in its shadow at present. I take so little interest in my daily life that I hardly remember to eat and drink. Those two who have left the room are the only objects which retain a distinct material appearance to me; and that appearance causes me pain, amounting to agony. About her I won’t speak; and"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Wuthering Heights"
+    }
+   ]
+  },
+  {
+   "id": "p103",
+   "vars": {
+    "passage": "They had got me by this time into the apartment indicated by Mrs. Reed, and had thrust me upon a stool: my impulse was to rise from it like a spring; their two pair of hands arrested me instantly. “If you don’t sit still, you must be tied down,” said Bessie. “Miss Abbot, lend me your garters; she would break mine directly.” Miss Abbot turned to div"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p104",
+   "vars": {
+    "passage": "A quarter of an hour passed before lessons again began, during which the schoolroom was in a glorious tumult; for that space of time it seemed to be permitted to talk loud and more freely, and they used their privilege. The whole conversation ran on the breakfast, which one and all abused roundly. Poor things! it was the sole consolation they had. "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p105",
+   "vars": {
+    "passage": "“The lady who built the new part of this house as that tablet records, and whose son overlooks and directs everything here.” “Why?” “Because he is treasurer and manager of the establishment.” “Then this house does not belong to that tall lady who wears a watch, and who said we were to have some bread and cheese?” “To Miss Temple? Oh, no! I wish it "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p106",
+   "vars": {
+    "passage": "“She has been unkind to you, no doubt; because you see, she dislikes your cast of character, as Miss Scatcherd does mine; but how minutely you remember all she has done and said to you! What a singularly deep impression her injustice seems to have made on your heart! No ill-usage so brands its record on my feelings. Would you not be happier if you "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p107",
+   "vars": {
+    "passage": "When the typhus fever had fulfilled its mission of devastation at Lowood, it gradually disappeared from thence; but not till its virulence and the number of its victims had drawn public attention on the school. Inquiry was made into the origin of the scourge, and by degrees various facts came out which excited public indignation in a high degree. T"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p108",
+   "vars": {
+    "passage": "“Humbug! Most things free-born will submit to anything for a salary; therefore, keep to yourself, and don’t venture on generalities of which you are intensely ignorant. However, I mentally shake hands with you for your answer, despite its inaccuracy; and as much for the manner in which it was said, as for the substance of the speech; the manner was"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p109",
+   "vars": {
+    "passage": "“Repentance is said to be its cure, sir.” “It is not its cure. Reformation may be its cure; and I could reform—I have strength yet for that—if—but where is the use of thinking of it, hampered, burdened, cursed as I am? Besides, since happiness is irrevocably denied me, I have a right to get pleasure out of life: and I will get it, cost what it may."
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p110",
+   "vars": {
+    "passage": "Adèle here came running up again. “Monsieur, John has just been to say that your agent has called and wishes to see you.” “Ah! in that case I must abridge. Opening the window, I walked in upon them; liberated Céline from my protection; gave her notice to vacate her hotel; offered her a purse for immediate exigencies; disregarded screams, hysterics,"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p111",
+   "vars": {
+    "passage": "As far as person went, she answered point for point, both to my picture and Mrs. Fairfax’s description. The noble bust, the sloping shoulders, the graceful neck, the dark eyes and black ringlets were all there;—but her face? Her face was like her mother’s; a youthful unfurrowed likeness: the same low brow, the same high features, the same pride. It"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p112",
+   "vars": {
+    "passage": "At last coffee is brought in, and the gentlemen are summoned. I sit in the shade—if any shade there be in this brilliantly-lit apartment; the window-curtain half hides me. Again the arch yawns; they come. The collective appearance of the gentlemen, like that of the ladies, is very imposing: they are all costumed in black; most of them are tall, som"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p113",
+   "vars": {
+    "passage": "“Did you take any cold that night you half drowned me?” “Not the least.” “Return to the drawing-room: you are deserting too early.” “I am tired, sir.” He looked at me for a minute. “And a little depressed,” he said. “What about? Tell me.” “Nothing—nothing, sir. I am not depressed.” “But I affirm that you are: so much depressed that a few more words"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p114",
+   "vars": {
+    "passage": "I wondered what they were going to do the first evening a change of entertainment was proposed: they spoke of “playing charades,” but in my ignorance I did not understand the term. The servants were called in, the dining-room tables wheeled away, the lights otherwise disposed, the chairs placed in a semicircle opposite the arch. While Mr. Rochester"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p115",
+   "vars": {
+    "passage": "Where was I? Did I wake or sleep? Had I been dreaming? Did I dream still? The old woman’s voice had changed: her accent, her gesture, and all were familiar to me as my own face in a glass—as the speech of my own tongue. I got up, but did not go. I looked; I stirred the fire, and I looked again: but she drew her bonnet and her bandage closer about h"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p116",
+   "vars": {
+    "passage": "I reflected, and thought, on the whole, I had. It was a comfort; but, indeed, I had been on my guard almost from the beginning of the interview. Something of masquerade I suspected. I knew gipsies and fortune-tellers did not express themselves as this seeming old woman had expressed herself; besides I had noted her feigned voice, her anxiety to con"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p117",
+   "vars": {
+    "passage": "“I hope no one is dead,” I said, glancing at his black dress. He too looked down at the crape round his hat and replied— “Mr. John died yesterday was a week, at his chambers in London.” “Mr. John?” “Yes.” “And how does his mother bear it?” “Why, you see, Miss Eyre, it is not a common mishap: his life has been very wild: these last three years he ga"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p118",
+   "vars": {
+    "passage": "He was not in any of the lower rooms; he was not in the yard, the stables, or the grounds. I asked Mrs. Fairfax if she had seen him;—yes: she believed he was playing billiards with Miss Ingram. To the billiard-room I hastened: the click of balls and the hum of voices resounded thence; Mr. Rochester, Miss Ingram, the two Misses Eshton, and their adm"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p119",
+   "vars": {
+    "passage": "I drew out my purse; a meagre thing it was. “Five shillings, sir.” He took the purse, poured the hoard into his palm, and chuckled over it as if its scantiness amused him. Soon he produced his pocket-book: “Here,” said he, offering me a note; it was fifty pounds, and he owed me but fifteen. I told him I had no change. “I don’t want change; you know"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p120",
+   "vars": {
+    "passage": "“You are in the right,” said she; and with these words we each went our separate way. As I shall not have occasion to refer either to her or her sister again, I may as well mention here, that Georgiana made an advantageous match with a wealthy worn-out man of fashion, and that Eliza actually took the veil, and is at this day superior of the convent"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p121",
+   "vars": {
+    "passage": "“I resumed my notice of you. There was something glad in your glance, and genial in your manner, when you conversed: I saw you had a social heart; it was the silent schoolroom—it was the tedium of your life—that made you mournful. I permitted myself the delight of being kind to you; kindness stirred emotion soon: your face became soft in expression"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p122",
+   "vars": {
+    "passage": "Some time passed before I felt tranquil even here: I had a vague dread that wild cattle might be near, or that some sportsman or poacher might discover me. If a gust of wind swept the waste, I looked up, fearing it was the rush of a bull; if a plover whistled, I imagined it a man. Finding my apprehensions unfounded, however, and calmed by the deep "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p123",
+   "vars": {
+    "passage": "Having crossed the marsh, I saw a trace of white over the moor. I approached it; it was a road or a track: it led straight up to the light, which now beamed from a sort of knoll, amidst a clump of trees—firs, apparently, from what I could distinguish of the character of their forms and foliage through the gloom. My star vanished as I drew near: som"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p124",
+   "vars": {
+    "passage": "“But where shall I go if you drive me away? What shall I do?” “Oh, I’ll warrant you know where to go and what to do. Mind you don’t do wrong, that’s all. Here is a penny; now go—” “A penny cannot feed me, and I have no strength to go farther. Don’t shut the door:—oh, don’t, for God’s sake!” “I must; the rain is driving in—” “Tell the young ladies. "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p125",
+   "vars": {
+    "passage": "“Nay; he doesn’t live here: he is only staying a while. When he is at home, he is in his own parish at Morton.” “That village a few miles off? “Aye.” “And what is he?” “He is a parson.” I remembered the answer of the old housekeeper at the parsonage, when I had asked to see the clergyman. “This, then, was his father’s residence?” “Aye; old Mr. Rive"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p126",
+   "vars": {
+    "passage": "I felt I became a favourite in the neighbourhood. Whenever I went out, I heard on all sides cordial salutations, and was welcomed with friendly smiles. To live amidst general regard, though it be but the regard of working people, is like “sitting in sunshine, calm and sweet;” serene inward feelings bud and bloom under the ray. At this period of my "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p127",
+   "vars": {
+    "passage": "“Jane, I excuse you for the present: two months’ grace I allow you for the full enjoyment of your new position, and for pleasing yourself with this late-found charm of relationship; but then, I hope you will begin to look beyond Moor House and Morton, and sisterly society, and the selfish calm and sensual comfort of civilised affluence. I hope your"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p128",
+   "vars": {
+    "passage": "I felt as if an awful charm was framing round and gathering over me: I trembled to hear some fatal word spoken which would at once declare and rivet the spell. “And what does your heart say?” demanded St. John. “My heart is mute,—my heart is mute,” I answered, struck and thrilled. “Then I must speak for it,” continued the deep, relentless voice. “J"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p129",
+   "vars": {
+    "passage": "I have now been married ten years. I know what it is to live entirely for and with what I love best on earth. I hold myself supremely blest—blest beyond what language can express; because I am my husband’s life as fully as he is mine. No woman was ever nearer to her mate than I am: ever more absolutely bone of his bone and flesh of his flesh. I kno"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Jane Eyre"
+    }
+   ]
+  },
+  {
+   "id": "p130",
+   "vars": {
+    "passage": "“I have often observed how little young ladies are interested by books of a serious stamp, though written solely for their benefit. It amazes me, I confess; for certainly there can be nothing so advantageous to them as instruction. But I will no longer importune my young cousin.” Then, turning to Mr. Bennet, he offered himself as his antagonist at "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p131",
+   "vars": {
+    "passage": "In describing to her all the grandeur of Lady Catherine and her mansion, with occasional digressions in praise of his own humble abode, and the improvements it was receiving, he was happily employed until the gentlemen joined them; and he found in Mrs. Philips a very attentive listener, whose opinion of his consequence increased with what she heard"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p132",
+   "vars": {
+    "passage": "“It was the prospect of constant society, and good society,” he added, “which was my chief inducement to enter the ----shire. I know it to be a most respectable, agreeable corps; and my friend Denny tempted me further by his account of their present quarters, and the very great attentions and excellent acquaintance Meryton had procured them. Societ"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p133",
+   "vars": {
+    "passage": "The two young ladies were summoned from the shrubbery, where this conversation passed, by the arrival of some of the very persons of whom they had been speaking; Mr. Bingley and his sisters came to give their personal invitation for the long expected ball at Netherfield, which was fixed for the following Tuesday. The two ladies were delighted to se"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p134",
+   "vars": {
+    "passage": "“You must give me leave to flatter myself, my dear cousin, that your refusal of my addresses are merely words of course. My reasons for believing it are briefly these:--It does not appear to me that my hand is unworthy of your acceptance, or that the establishment I can offer would be any other than highly desirable. My situation in life, my connec"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p135",
+   "vars": {
+    "passage": "“You are too sensible a girl, Lizzy, to fall in love merely because you are warned against it; and, therefore, I am not afraid of speaking openly. Seriously, I would have you be on your guard. Do not involve yourself, or endeavour to involve him, in an affection which the want of fortune would make so very imprudent. I have nothing to say against h"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p136",
+   "vars": {
+    "passage": "The wedding took place: the bride and bridegroom set off for Kent from the church door, and everybody had as much to say or to hear on the subject as usual. Elizabeth soon heard from her friend, and their correspondence was as regular and frequent as it ever had been: that it should be equally unreserved was impossible. Elizabeth could never addres"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p137",
+   "vars": {
+    "passage": "Elizabeth then contrived to sit by her aunt. Their first subject was her sister; and she was more grieved than astonished to hear, in reply to her minute inquiries, that though Jane always struggled to support her spirits, there were periods of dejection. It was reasonable, however, to hope that they would not continue long. Mrs. Gardiner gave her "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p138",
+   "vars": {
+    "passage": "Colonel Fitzwilliam seemed really glad to see them: anything was a welcome relief to him at Rosings; and Mrs. Collins’s pretty friend had, moreover, caught his fancy very much. He now seated himself by her, and talked so agreeably of Kent and Hertfordshire, of travelling and staying at home, of new books and music, that Elizabeth had never been hal"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p139",
+   "vars": {
+    "passage": "“I imagine your cousin brought you down with him chiefly for the sake of having somebody at his disposal. I wonder he does not marry, to secure a lasting convenience of that kind. But, perhaps, his sister does as well for the present; and, as she is under his sole care, he may do what he likes with her.” “No,” said Colonel Fitzwilliam, “that is an "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p140",
+   "vars": {
+    "passage": "“But I hope there is no strong attachment on either side,” said Jane. “I am sure there is not on his. I will answer for it, he never cared three straws about her. Who could about such a nasty little freckled thing?” Elizabeth was shocked to think that, however incapable of such coarseness of expression herself, the coarseness of the sentiment was l"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p141",
+   "vars": {
+    "passage": "“Oh! where, where is my uncle?” cried Elizabeth, darting from her seat as she finished the letter, in eagerness to follow him, without losing a moment of the time so precious; but as she reached the door, it was opened by a servant, and Mr. Darcy appeared. Her pale face and impetuous manner made him start, and before he could recover himself enough"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p142",
+   "vars": {
+    "passage": "“Not the slightest. I can remember no symptom of affection on either side; and had anything of the kind been perceptible, you must be aware that ours is not a family on which it could be thrown away. When first he entered the corps, she was ready enough to admire him; but so we all were. Every girl in or near Meryton was out of her senses about him"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p143",
+   "vars": {
+    "passage": "Mrs. Bennet, to whose apartment they all repaired, after a few minutes’ conversation together, received them exactly as might be expected; with tears and lamentations of regret, invectives against the villainous conduct of Wickham, and complaints of her own sufferings and ill-usage; blaming everybody but the person to whose ill-judging indulgence t"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p144",
+   "vars": {
+    "passage": "Yet the misery, for which years of happiness were to offer no compensation, received soon afterwards material relief, from observing how much the beauty of her sister rekindled the admiration of her former lover. When first he came in, he had spoken to her but little, but every five minutes seemed to be giving her more of his attention. He found he"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p145",
+   "vars": {
+    "passage": "Elizabeth’s congratulations were given with a sincerity, a warmth, a delight, which words could but poorly express. Every sentence of kindness was a fresh source of happiness to Jane. But she would not allow herself to stay with her sister, or say half that remained to be said, for the present. “I must go instantly to my mother,” she cried. “I woul"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p146",
+   "vars": {
+    "passage": "“Miss Bennet, I am shocked and astonished. I expected to find a more reasonable young woman. But do not deceive yourself into a belief that I will ever recede. I shall not go away till you have given me the assurance I require.” “And I certainly never shall give it. I am not to be intimidated into anything so wholly unreasonable. Your Ladyship want"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p147",
+   "vars": {
+    "passage": "“I would have thanked you before, my dear aunt, as I ought to have done, for your long, kind, satisfactory detail of particulars; but, to say the truth, I was too cross to write. You supposed more than really existed. But now suppose as much as you choose; give a loose to your fancy, indulge your imagination in every possible flight which the subje"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "Pride and Prejudice"
+    }
+   ]
+  },
+  {
+   "id": "p148",
+   "vars": {
+    "passage": "Sherlock Holmes was transformed when he was hot upon such a scent as this. Men who had only known the quiet thinker and logician of Baker Street would have failed to recognise him. His face flushed and darkened. His brows were drawn into two hard black lines, while his eyes shone out from beneath them with a steely glitter. His face was bent downwa"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  },
+  {
+   "id": "p149",
+   "vars": {
+    "passage": "“Yes; one of my natural enemies, or, shall I say, my natural prey. Briefly, Watson, I am in the midst of a very remarkable inquiry, and I have hoped to find a clue in the incoherent ramblings of these sots, as I have done before now. Had I been recognised in that den my life would not have been worth an hour’s purchase; for I have used it before no"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  },
+  {
+   "id": "p150",
+   "vars": {
+    "passage": "“Was the window open?” “Yes.” “Then he might have called to you?” “He might.” “He only, as I understand, gave an inarticulate cry?” “Yes.” “A call for help, you thought?” “Yes. He waved his hands.” “But it might have been a cry of surprise. Astonishment at the unexpected sight of you might cause him to throw up his hands?” “It is possible.” “And yo"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  },
+  {
+   "id": "p151",
+   "vars": {
+    "passage": "“Very glad to see you. I dine at seven. There is a woodcock, I believe. By the way, in view of recent occurrences, perhaps I ought to ask Mrs. Hudson to examine its crop.” I had been delayed at a case, and it was a little after half-past six when I found myself in Baker Street once more. As I approached the house I saw a tall man in a Scotch bonnet"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  },
+  {
+   "id": "p152",
+   "vars": {
+    "passage": "Sherlock Holmes was, as I expected, lounging about his sitting-room in his dressing-gown, reading the agony column of The Times and smoking his before-breakfast pipe, which was composed of all the plugs and dottles left from his smokes of the day before, all carefully dried and collected on the corner of the mantelpiece. He received us in his quiet"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  },
+  {
+   "id": "p153",
+   "vars": {
+    "passage": "“It is very good of Lord St. Simon to honour my head by putting it on a level with his own,” said Sherlock Holmes, laughing. “I think that I shall have a whisky and soda and a cigar after all this cross-questioning. I had formed my conclusions as to the case before our client came into the room.” “My dear Holmes!” “I have notes of several similar c"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  },
+  {
+   "id": "p154",
+   "vars": {
+    "passage": "“When evening came I felt that it would be an imprudence to leave so precious a thing in the office behind me. Bankers’ safes had been forced before now, and why should not mine be? If so, how terrible would be the position in which I should find myself! I determined, therefore, that for the next few days I would always carry the case backward and "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  },
+  {
+   "id": "p155",
+   "vars": {
+    "passage": "“As long as she was on the scene he could not take any action without a horrible exposure of the woman whom he loved. But the instant that she was gone he realised how crushing a misfortune this would be for you, and how all-important it was to set it right. He rushed down, just as he was, in his bare feet, opened the window, sprang out into the sn"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  },
+  {
+   "id": "p156",
+   "vars": {
+    "passage": "“It is an old maxim of mine that when you have excluded the impossible, whatever remains, however improbable, must be the truth. Now, I knew that it was not you who had brought it down, so there only remained your niece and the maids. But if it were the maids, why should your son allow himself to be accused in their place? There could be no possibl"
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  },
+  {
+   "id": "p157",
+   "vars": {
+    "passage": "“Better close the front door,” cried Holmes, and we all rushed down the stairs together. We had hardly reached the hall when we heard the baying of a hound, and then a scream of agony, with a horrible worrying sound which it was dreadful to listen to. An elderly man with a red face and shaking limbs came staggering out at a side door. “My God!” he "
+   },
+   "checks": [
+    {
+     "type": "equals",
+     "value": "The Adventures of Sherlock Holmes"
+    }
+   ]
+  }
+ ],
+ "results": [
+  {
+   "case": "p001",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected \"Alice's Adventures in Wonderland\""
+    }
+   ],
+   "latency_ms": 108.8,
+   "input_tokens": 150,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p002",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected \"Alice's Adventures in Wonderland\""
+    }
+   ],
+   "latency_ms": 88.3,
+   "input_tokens": 113,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p003",
+   "repeat": 1,
+   "output": "Alice's Adventures in Wonderland",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 301.0,
+   "input_tokens": 124,
+   "output_tokens": 13,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p004",
+   "repeat": 1,
+   "output": "Alice's Adventures in Wonderland",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 101.4,
+   "input_tokens": 123,
+   "output_tokens": 13,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p005",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected \"Alice's Adventures in Wonderland\""
+    }
+   ],
+   "latency_ms": 96.4,
+   "input_tokens": 132,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p006",
+   "repeat": 1,
+   "output": "The War of the Worlds",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Time Machine'"
+    }
+   ],
+   "latency_ms": 81.0,
+   "input_tokens": 172,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p007",
+   "repeat": 1,
+   "output": "The Time Machine",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 69.4,
+   "input_tokens": 132,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p008",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Time Machine'"
+    }
+   ],
+   "latency_ms": 107.2,
+   "input_tokens": 132,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p009",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Time Machine'"
+    }
+   ],
+   "latency_ms": 44.3,
+   "input_tokens": 126,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p010",
+   "repeat": 1,
+   "output": "The Time Machine",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 71.4,
+   "input_tokens": 134,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p011",
+   "repeat": 1,
+   "output": "The Time Machine",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 57.3,
+   "input_tokens": 127,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p012",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Time Machine'"
+    }
+   ],
+   "latency_ms": 117.5,
+   "input_tokens": 129,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p013",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Time Machine'"
+    }
+   ],
+   "latency_ms": 109.7,
+   "input_tokens": 124,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p014",
+   "repeat": 1,
+   "output": "The Time Machine",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 65.1,
+   "input_tokens": 129,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p015",
+   "repeat": 1,
+   "output": "The Time Machine",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 60.1,
+   "input_tokens": 127,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p016",
+   "repeat": 1,
+   "output": "The War of the Worlds",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 112.2,
+   "input_tokens": 118,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p017",
+   "repeat": 1,
+   "output": "The War of the Worlds",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 84.9,
+   "input_tokens": 130,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p018",
+   "repeat": 1,
+   "output": "The War of the Worlds",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 106.9,
+   "input_tokens": 123,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p019",
+   "repeat": 1,
+   "output": "The War of the Worlds",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 85.8,
+   "input_tokens": 132,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p020",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The War of the Worlds'"
+    }
+   ],
+   "latency_ms": 68.7,
+   "input_tokens": 131,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p021",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The War of the Worlds'"
+    }
+   ],
+   "latency_ms": 111.1,
+   "input_tokens": 126,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p022",
+   "repeat": 1,
+   "output": "The War of the Worlds",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 71.4,
+   "input_tokens": 116,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p023",
+   "repeat": 1,
+   "output": "The War of the Worlds",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 106.2,
+   "input_tokens": 124,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p024",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The War of the Worlds'"
+    }
+   ],
+   "latency_ms": 44.6,
+   "input_tokens": 120,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p025",
+   "repeat": 1,
+   "output": "The War of the Worlds",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 217.7,
+   "input_tokens": 132,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p026",
+   "repeat": 1,
+   "output": "The Time Machine",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The War of the Worlds'"
+    }
+   ],
+   "latency_ms": 46.2,
+   "input_tokens": 124,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p027",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The War of the Worlds'"
+    }
+   ],
+   "latency_ms": 61.6,
+   "input_tokens": 130,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p028",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The War of the Worlds'"
+    }
+   ],
+   "latency_ms": 92.1,
+   "input_tokens": 133,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p029",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The War of the Worlds'"
+    }
+   ],
+   "latency_ms": 78.5,
+   "input_tokens": 124,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p030",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The War of the Worlds'"
+    }
+   ],
+   "latency_ms": 71.3,
+   "input_tokens": 135,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p031",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 79.7,
+   "input_tokens": 126,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p032",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Frankenstein'"
+    }
+   ],
+   "latency_ms": 112.1,
+   "input_tokens": 125,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p033",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 55.8,
+   "input_tokens": 124,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p034",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 76.6,
+   "input_tokens": 124,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p035",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 69.5,
+   "input_tokens": 121,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p036",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 90.6,
+   "input_tokens": 117,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p037",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 55.5,
+   "input_tokens": 121,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p038",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 101.4,
+   "input_tokens": 127,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p039",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 58.7,
+   "input_tokens": 125,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p040",
+   "repeat": 1,
+   "output": "Treasure Island",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'A Tale of Two Cities'"
+    }
+   ],
+   "latency_ms": 46.7,
+   "input_tokens": 141,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p041",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 103.6,
+   "input_tokens": 116,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p042",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'A Tale of Two Cities'"
+    }
+   ],
+   "latency_ms": 97.8,
+   "input_tokens": 128,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p043",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'A Tale of Two Cities'"
+    }
+   ],
+   "latency_ms": 95.2,
+   "input_tokens": 118,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p044",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 96.1,
+   "input_tokens": 129,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p045",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'A Tale of Two Cities'"
+    }
+   ],
+   "latency_ms": 63.0,
+   "input_tokens": 117,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p046",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 99.8,
+   "input_tokens": 132,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p047",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 93.6,
+   "input_tokens": 123,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p048",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'A Tale of Two Cities'"
+    }
+   ],
+   "latency_ms": 59.0,
+   "input_tokens": 127,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p049",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 86.0,
+   "input_tokens": 122,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p050",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 133.9,
+   "input_tokens": 173,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p051",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 81.3,
+   "input_tokens": 130,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p052",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 77.1,
+   "input_tokens": 104,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p053",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 96.3,
+   "input_tokens": 154,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p054",
+   "repeat": 1,
+   "output": "The Picture of Dorian Gray",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'A Tale of Two Cities'"
+    }
+   ],
+   "latency_ms": 86.4,
+   "input_tokens": 138,
+   "output_tokens": 8,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p055",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 97.3,
+   "input_tokens": 130,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p056",
+   "repeat": 1,
+   "output": "Treasure Island",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 46.7,
+   "input_tokens": 123,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p057",
+   "repeat": 1,
+   "output": "Treasure Island",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 74.7,
+   "input_tokens": 124,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p058",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Treasure Island'"
+    }
+   ],
+   "latency_ms": 74.4,
+   "input_tokens": 121,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p059",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Treasure Island'"
+    }
+   ],
+   "latency_ms": 45.2,
+   "input_tokens": 119,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p060",
+   "repeat": 1,
+   "output": "Treasure Island",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 65.8,
+   "input_tokens": 126,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p061",
+   "repeat": 1,
+   "output": "The Picture of Dorian Gray",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 92.3,
+   "input_tokens": 124,
+   "output_tokens": 8,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p062",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Picture of Dorian Gray'"
+    }
+   ],
+   "latency_ms": 112.5,
+   "input_tokens": 124,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p063",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Picture of Dorian Gray'"
+    }
+   ],
+   "latency_ms": 112.8,
+   "input_tokens": 138,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p064",
+   "repeat": 1,
+   "output": "The Picture of Dorian Gray",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 64.0,
+   "input_tokens": 120,
+   "output_tokens": 8,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p065",
+   "repeat": 1,
+   "output": "The Picture of Dorian Gray",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 78.4,
+   "input_tokens": 130,
+   "output_tokens": 8,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p066",
+   "repeat": 1,
+   "output": "The Picture of Dorian Gray",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 96.1,
+   "input_tokens": 132,
+   "output_tokens": 8,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p067",
+   "repeat": 1,
+   "output": "The Picture of Dorian Gray",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 59.8,
+   "input_tokens": 120,
+   "output_tokens": 8,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p068",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Picture of Dorian Gray'"
+    }
+   ],
+   "latency_ms": 45.1,
+   "input_tokens": 115,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p069",
+   "repeat": 1,
+   "output": "The Picture of Dorian Gray",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 97.5,
+   "input_tokens": 125,
+   "output_tokens": 8,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p070",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Picture of Dorian Gray'"
+    }
+   ],
+   "latency_ms": 63.9,
+   "input_tokens": 116,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p071",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 47.7,
+   "input_tokens": 118,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p072",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 46.6,
+   "input_tokens": 143,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p073",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 75.6,
+   "input_tokens": 118,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p074",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 45.1,
+   "input_tokens": 125,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p075",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 51.4,
+   "input_tokens": 124,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p076",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 75.2,
+   "input_tokens": 133,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p077",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 65.0,
+   "input_tokens": 123,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p078",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 54.5,
+   "input_tokens": 135,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p079",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Dracula'"
+    }
+   ],
+   "latency_ms": 79.8,
+   "input_tokens": 117,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p080",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 71.3,
+   "input_tokens": 116,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p081",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 44.0,
+   "input_tokens": 131,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p082",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 41.2,
+   "input_tokens": 130,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p083",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 63.3,
+   "input_tokens": 145,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p084",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 92.8,
+   "input_tokens": 115,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p085",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 62.3,
+   "input_tokens": 127,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p086",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 52.6,
+   "input_tokens": 134,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p087",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 47.0,
+   "input_tokens": 135,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p088",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 45.8,
+   "input_tokens": 120,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p089",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 76.2,
+   "input_tokens": 122,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p090",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 59.0,
+   "input_tokens": 118,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p091",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 74.3,
+   "input_tokens": 118,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p092",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 90.4,
+   "input_tokens": 133,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p093",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 55.1,
+   "input_tokens": 128,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p094",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 86.4,
+   "input_tokens": 128,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p095",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 88.1,
+   "input_tokens": 121,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p096",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 73.8,
+   "input_tokens": 116,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p097",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 59.3,
+   "input_tokens": 124,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p098",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 78.5,
+   "input_tokens": 125,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p099",
+   "repeat": 1,
+   "output": "Wuthering Heights",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 69.7,
+   "input_tokens": 117,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p100",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 41.7,
+   "input_tokens": 118,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p101",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 136.1,
+   "input_tokens": 131,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p102",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Wuthering Heights'"
+    }
+   ],
+   "latency_ms": 80.8,
+   "input_tokens": 119,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p103",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 61.7,
+   "input_tokens": 131,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p104",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Jane Eyre'"
+    }
+   ],
+   "latency_ms": 114.9,
+   "input_tokens": 113,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p105",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Jane Eyre'"
+    }
+   ],
+   "latency_ms": 150.2,
+   "input_tokens": 127,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p106",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 44.6,
+   "input_tokens": 121,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p107",
+   "repeat": 1,
+   "output": "The Time Machine",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Jane Eyre'"
+    }
+   ],
+   "latency_ms": 58.1,
+   "input_tokens": 131,
+   "output_tokens": 6,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p108",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Jane Eyre'"
+    }
+   ],
+   "latency_ms": 59.9,
+   "input_tokens": 125,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p109",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 49.4,
+   "input_tokens": 136,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p110",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 76.5,
+   "input_tokens": 140,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p111",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 51.2,
+   "input_tokens": 128,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p112",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 61.2,
+   "input_tokens": 133,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p113",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 61.9,
+   "input_tokens": 127,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p114",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 57.3,
+   "input_tokens": 119,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p115",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 40.9,
+   "input_tokens": 132,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p116",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Jane Eyre'"
+    }
+   ],
+   "latency_ms": 84.3,
+   "input_tokens": 118,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p117",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 69.3,
+   "input_tokens": 123,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p118",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 64.6,
+   "input_tokens": 138,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p119",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 63.1,
+   "input_tokens": 141,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p120",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Jane Eyre'"
+    }
+   ],
+   "latency_ms": 161.5,
+   "input_tokens": 120,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p121",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 53.1,
+   "input_tokens": 115,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p122",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 51.5,
+   "input_tokens": 130,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p123",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 46.0,
+   "input_tokens": 132,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p124",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 81.4,
+   "input_tokens": 151,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p125",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 49.8,
+   "input_tokens": 142,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p126",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Jane Eyre'"
+    }
+   ],
+   "latency_ms": 74.6,
+   "input_tokens": 129,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p127",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 47.2,
+   "input_tokens": 121,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p128",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 55.5,
+   "input_tokens": 125,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p129",
+   "repeat": 1,
+   "output": "Jane Eyre",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 43.0,
+   "input_tokens": 122,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p130",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 80.0,
+   "input_tokens": 119,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p131",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 106.8,
+   "input_tokens": 124,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p132",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 116.6,
+   "input_tokens": 132,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p133",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 91.4,
+   "input_tokens": 110,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p134",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Pride and Prejudice'"
+    }
+   ],
+   "latency_ms": 55.3,
+   "input_tokens": 121,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p135",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Pride and Prejudice'"
+    }
+   ],
+   "latency_ms": 60.3,
+   "input_tokens": 118,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p136",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 96.0,
+   "input_tokens": 110,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p137",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 92.2,
+   "input_tokens": 116,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p138",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 72.7,
+   "input_tokens": 125,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p139",
+   "repeat": 1,
+   "output": "A Tale of Two Cities",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Pride and Prejudice'"
+    }
+   ],
+   "latency_ms": 82.6,
+   "input_tokens": 125,
+   "output_tokens": 10,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p140",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 72.7,
+   "input_tokens": 112,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p141",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 80.8,
+   "input_tokens": 112,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p142",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Pride and Prejudice'"
+    }
+   ],
+   "latency_ms": 45.7,
+   "input_tokens": 110,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p143",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 90.9,
+   "input_tokens": 121,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p144",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Pride and Prejudice'"
+    }
+   ],
+   "latency_ms": 70.4,
+   "input_tokens": 109,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p145",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 98.4,
+   "input_tokens": 116,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p146",
+   "repeat": 1,
+   "output": "Pride and Prejudice",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 74.9,
+   "input_tokens": 116,
+   "output_tokens": 9,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p147",
+   "repeat": 1,
+   "output": "Frankenstein",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'Pride and Prejudice'"
+    }
+   ],
+   "latency_ms": 72.5,
+   "input_tokens": 118,
+   "output_tokens": 7,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p148",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 111.4,
+   "input_tokens": 123,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p149",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 82.3,
+   "input_tokens": 137,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p150",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 111.1,
+   "input_tokens": 127,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p151",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 97.3,
+   "input_tokens": 134,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p152",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 107.3,
+   "input_tokens": 126,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p153",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 115.3,
+   "input_tokens": 127,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p154",
+   "repeat": 1,
+   "output": "Dracula",
+   "error": "",
+   "passed": false,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": false,
+     "detail": "expected 'The Adventures of Sherlock Holmes'"
+    }
+   ],
+   "latency_ms": 66.8,
+   "input_tokens": 107,
+   "output_tokens": 5,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p155",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 106.6,
+   "input_tokens": 115,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p156",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 102.5,
+   "input_tokens": 120,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  },
+  {
+   "case": "p157",
+   "repeat": 1,
+   "output": "The Adventures of Sherlock Holmes",
+   "error": "",
+   "passed": true,
+   "checks": [
+    {
+     "type": "equals",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "latency_ms": 84.4,
+   "input_tokens": 123,
+   "output_tokens": 11,
+   "cost": null,
+   "finish": "stop"
+  }
+ ],
+ "summary": {
+  "cases": 157,
+  "passed": 103,
+  "pass_rate": 0.6560509554140127,
+  "pass_low": 0.5788177210022041,
+  "pass_high": 0.7258301001554174,
+  "errors": 0,
+  "latency_p50": 74.9,
+  "latency_p95": 116.6,
+  "input_tokens": 19751,
+  "output_tokens": 1174,
+  "cost": null
+ }
+}
